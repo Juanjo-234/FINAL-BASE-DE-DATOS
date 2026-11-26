@@ -103,7 +103,47 @@ SUSCRIPCION 1—N CUOTA
 SOCIO N—M CLASE, resuelta con la tabla intermedia INSCRIPCION
 ACTIVIDAD, INSTRUCTOR y SALA 1—N CLASE los pagos mensuales derivados de cada suscripción, detallando los importes, fechas de cobro y métodos utilizados (Efectivo, Débito, Crédito, Transferencia).
 
-
-
 <img width="7399" height="2572" alt="FASES DE NORMALIZACION-FINAL drawio" src="https://github.com/user-attachments/assets/690dde47-0649-40df-b59a-5effbfa04f14" />
 
+-----------------------------------------------------------------------------------------------------------------------------------------------
+Capturas de los ejercicios de la UNIDAD 2(hechos a mano):
+EJERCICIO 1
+<img width="1700" height="2338" alt="EJERCICIO-1-DER" src="https://github.com/user-attachments/assets/8dc74f09-019f-4900-8efa-d8a779b94ce4" />
+EJERCICIO 2
+<img width="1700" height="2338" alt="EJERCICIO-2-DER" src="https://github.com/user-attachments/assets/11ac5f57-b2a5-4147-b4f8-0bade4e5381f" />
+EJERCICIO 3
+<img width="1700" height="2338" alt="EJERCICIO-3-DER" src="https://github.com/user-attachments/assets/bd441294-9164-49c3-9d42-51f8179c4237" />
+EJERCICIO 4
+<img width="1700" height="2338" alt="EJERCICIO-4-DER" src="https://github.com/user-attachments/assets/94dec59f-92d0-4366-9b72-2ac94d036b59" />
+EJERCICIO 5
+<img width="1700" height="2338" alt="EJERCICIO-5-DER" src="https://github.com/user-attachments/assets/3a61f644-4ba1-4092-9431-defe6e031061" />
+EJERCICIO 6
+<img width="1700" height="2338" alt="EJERCICIO-6-DER" src="https://github.com/user-attachments/assets/c2a119d5-8651-4126-84cd-13cb13e945f6" />
+EJERCICIO 7
+<img width="1700" height="2338" alt="EJERCICIO-7-DER" src="https://github.com/user-attachments/assets/922377d5-e559-4145-94b5-670954fb86e4" />
+EJERCICIO 8
+<img width="1700" height="2338" alt="EJERCICIO-8-DER" src="https://github.com/user-attachments/assets/bb806c28-60c0-429c-8e1d-dd4b04f47427" />
+EJERCICIO 9
+<img width="1700" height="2338" alt="EJERCICIO-9-DER" src="https://github.com/user-attachments/assets/5e1de999-3c88-42d6-98cf-fd8f5d957ea7" />
+EJERCICIO 10
+<img width="1700" height="2338" alt="EJERCICIO-10-DER" src="https://github.com/user-attachments/assets/8348905f-b362-4742-8494-20fb2d561160" />
+EJERCICIO 11
+<img width="1700" height="2338" alt="EJERCICIO-11-DER" src="https://github.com/user-attachments/assets/177c6b67-5d1e-4328-852c-06af06597c6d" />
+EJERCICIO 12
+<img width="1700" height="2338" alt="EJERCICIO-12-DER" src="https://github.com/user-attachments/assets/73df9141-84fd-490f-b940-45547308b7c3" />
+EJERCICIO 13
+<img width="1700" height="2338" alt="EJERCICIO-13-DER" src="https://github.com/user-attachments/assets/2b94a318-d543-498b-8477-f586b099f8d2" />
+EJERCICIO 14
+<img width="1700" height="2338" alt="EJERCICIO-14-DER" src="https://github.com/user-attachments/assets/9ec0609e-8044-4c58-a705-416005f60193" />
+EJERCICIO 15
+<img width="1700" height="2338" alt="EJERCICIO-15-DER" src="https://github.com/user-attachments/assets/aa82ee5d-dd12-45f6-aca7-9eeb06183c4e" />
+EJERCICIO 16
+<img width="1700" height="2338" alt="EJERCICIO-16-DER" src="https://github.com/user-attachments/assets/04fccadf-fb00-47bb-a663-245cb885731e" />
+EJERCICIO 17
+<img width="1700" height="2338" alt="EJERCICIO-17-DER" src="https://github.com/user-attachments/assets/19dbe543-b35f-44b0-b15f-c7173fcaa6bd" />
+EJERCICIO 18
+<img width="1700" height="2338" alt="EJERCICIO-18-DER" src="https://github.com/user-attachments/assets/9c3c7655-c571-4a89-95fa-69ce4526511c" />
+EJERCICIO 19
+<img width="1700" height="2338" alt="EJERCICIO-19-DER" src="https://github.com/user-attachments/assets/92029e83-95c4-4f4f-ad81-fc07dc6d0c0e" />
+EJERCICIO 10
+<img width="1700" height="2338" alt="EJERCICIO-20-DER" src="https://github.com/user-attachments/assets/f8fd0330-251b-48b7-9e15-c5468ba5fb18" />
