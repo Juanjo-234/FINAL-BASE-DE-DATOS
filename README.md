@@ -1,5 +1,5 @@
 # FINAL-BASE-DE-DATOS
----------------------------------------------EXPLICACION DEL MODELO ENTIDAD-RELACIÓN--------------------------------------------------------------------------
+---------------------------------------------EXPLICACION DEL MODELO ENTIDAD-RELACIÓN---------------------------------------------------------------
 En este diagrama representa el **Modelo Entidad-Relación (MER)** de un sistema de gestión para un **club, gimnasio o centro deportivo**. En él se estructuran y relacionan los datos clave necesarios para operar las actividades diarias de la institución, abarcando la administración de socios, la contratación de planes, el control de pagos (cuotas), la programación de clases, la asignación de espacios físicos (salas) y el personal docente (instructores).
 
 A continuación, se detalla cada uno de los componentes principales que conforman este modelo:
@@ -20,6 +20,7 @@ A continuación, se detalla cada uno de los componentes principales que conforma
 * **Gestión de Membresías**: Un `SOCIO` contrata una o varias `SUSCRIPCIÓN`es (`CONTRATA`), y cada suscripción está vinculada a un único `PLAN` (`CORRESPONDE`). Asimismo, cada suscripción genera de forma periódica las `CUOTA`s correspondientes (`GENERA`).
 * **Programación Académica**: Una `ACTIVIDAD` agrupa múltiples `CLASE`s (`TIENE`). Cada `CLASE` se imparte en una única `SALA` (`ALOJA`) y es dictada por un `INSTRUCTOR` (`DICTA`).
 * **Inscripciones a Clases**: Los socios se inscriben a las clases mediante la tabla intermedia `SOCIO-CLASE` (relaciones de tipo 1:N y N:1 con `SOCIO` y `CLASE` respectivamente bajo la etiqueta `INSCRIBE`).
+* <img width="4172" height="1692" alt="FINAL-BASE DE DATOS-DER drawio" src="https://github.com/user-attachments/assets/3d5cb6b5-eb2c-4bc0-a771-f8313fdb1b93" />
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------EXPLICACION DEL MODELO RELACIONAL--------------------------------------------------------------------------
 En este diagrama representa el **Modelo Relacional** de bases de datos para el mismo sistema de gestión de un club, gimnasio o centro deportivo. A diferencia de un diagrama entidad-relación conceptual, este diseño muestra la implementación técnica traducida en **tablas**, especificando para cada una sus campos o columnas, las **Claves Primarias (PK)** que identifican de forma única cada registro, y las **Claves Foráneas (FK)** que establecen las relaciones y la integridad referencial entre las tablas.
@@ -40,11 +41,11 @@ A continuación, se detallan las tablas y su estructura:
 * **SALA**: Detalla los espacios físicos disponibles mediante `ID_SALA` (PK), `NOMBRE`, `CAPACIDAD`, `TIPO`, `SUPERFICIE_M2` y `HABILITADA`.
 * **CLASE**: Programa las sesiones específicas de entrenamiento integrando `ID_CLASE` (PK), `FECHA`, `HORA_INICIO`, `HORA_FIN`, `CUPO`, `ESTADO` y las claves foráneas que la relacionan con su actividad (`ID_ACTIVIDAD`), instructor (`ID_INSTRUCTOR`) y sala (`ID_SALA`).
 * **INSCRIPCION**: Tabla intermedia que resuelve la relación muchos a muchos (N:M) entre socios y clases, compuesta por `ID_SOCIO` (PK/FK), `ID_CLASE` (PK/FK), `FECHA_INSCRIPCION` y `ESTADO`.
-<img width="4172" height="1692" alt="FINAL-BASE DE DATOS-DER drawio" src="https://github.com/user-attachments/assets/3d5cb6b5-eb2c-4bc0-a771-f8313fdb1b93" />
 
+<img width="1936" height="1582" alt="MODELO RELACIONAL-FINAL drawio" src="https://github.com/user-attachments/assets/1cd4ff26-2e3c-453b-9d65-c1cbbbf736e7" />
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
----------------------------------------------EXPLICACION DE LAS 4 FASES DE LA NORMALIZACIÓN-------------------------------------------------------------
+---------------------------------------------EXPLICACION DE LAS 4 FASES DE LA NORMALIZACIÓN---------------------------------------------
 En este informe, se explican los detalles de las 4 fases de normalización del modelo relacional de este proyecto final.
 
 FN0: tabla sin normalizar
@@ -101,7 +102,7 @@ PLAN_MEMBRESIA 1—N SUSCRIPCION
 SUSCRIPCION 1—N CUOTA
 SOCIO N—M CLASE, resuelta con la tabla intermedia INSCRIPCION
 ACTIVIDAD, INSTRUCTOR y SALA 1—N CLASE los pagos mensuales derivados de cada suscripción, detallando los importes, fechas de cobro y métodos utilizados (Efectivo, Débito, Crédito, Transferencia).
-<img width="1936" height="1582" alt="MODELO RELACIONAL-FINAL drawio" src="https://github.com/user-attachments/assets/1cd4ff26-2e3c-453b-9d65-c1cbbbf736e7" />
+
 
 
 <img width="7399" height="2572" alt="FASES DE NORMALIZACION-FINAL drawio" src="https://github.com/user-attachments/assets/690dde47-0649-40df-b59a-5effbfa04f14" />
