@@ -45,7 +45,7 @@ A continuación, se detallan las tablas y su estructura:
 <img width="1936" height="1582" alt="MODELO RELACIONAL-FINAL drawio" src="https://github.com/user-attachments/assets/1cd4ff26-2e3c-453b-9d65-c1cbbbf736e7" />
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
----------------------------------------------EXPLICACION DE LAS 4 FASES DE LA NORMALIZACIÓN---------------------------------------------
+---------------------------------------------EXPLICACION DE LAS 4 FASES DE LA NORMALIZACIÓN------------------------------------------
 En este informe, se explican los detalles de las 4 fases de normalización del modelo relacional de este proyecto final.
 
 FN0: tabla sin normalizar
